@@ -1,0 +1,35 @@
+🖥️ Configuration de la Machine Virtuelle
+
+Ce document décrit la configuration utilisée pour héberger le serveur web recevant les données de l’ESP32.
+
+📌 Système
+
+- Linux (Ubuntu ou Debian)
+- Serveur Apache2
+- PHP installé
+- Adresse IP fixe 
+
+⚙️ Installation
+
+Mettre à jour la VM :
+```bash
+sudo apt update
+sudo apt upgrade -y
+
+Installer Apache (si ce n'est pas encore fait) :
+sudo apt install apache2 -y
+
+Installer PHP (si ce n'est pas encore fait) :
+sudo apt install php libapache2-mod-php -y
+
+Pour les droits d'écriture :
+sudo chown -R www-data:www-data /var/www/html
+sudo chmod -R 775 (ou 777) /var/www/html
+
+
+Emplacement des fichiers : 
+Chemin à sélectionner où seront retrouvés, dans la machine virtuelle, les fichiers pour la page web. (/var/www/html)
+
+Création des fichiers : cd /var/www/html
+Puis, sudo nano (par exemple : index.php)
+
